@@ -1,0 +1,5 @@
+{
+  "name": "Kineto AI - Greek Cinema Studio",
+  "description": "A Netflix-style studio dashboard for generating scripts, storyboards, and video clips for Greek-themed cinema using Gemini and Veo models.",
+  "requestFramePermissions": []
+}
